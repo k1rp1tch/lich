@@ -2,9 +2,68 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>DIE MUTHAFUCKA DIE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Фотография с прямоугольником</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: none;
+        }
+
+        .image-container {
+            position: relative;
+            display: inline-block;
+            line-height: 0;
+        }
+
+        .photo {
+            display: block;
+            max-width: 100vw;
+            max-height: 100vh;
+            width: auto;
+            height: auto;
+        }
+
+        .black-rectangle {
+            position: absolute;
+            top: 58%;
+            left: 18%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+            height: 120px;
+            background-color: black;
+            transition: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .black-rectangle:hover {
+            background-color: transparent;
+            color: transparent;
+        }
+    </style>
 </head>
 <body>
-    <img src="https://sun9-74.userapi.com/s/v1/ig2/N81w4ABZFsHjAB6-HNqyzzCwLdkNmmM0g_S23xnym9bZDpfNeN_5iiKRszvKph81WIQLtgZVqmKHKFHLvv6Q3bIW.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x320,360x480,480x641,540x721,640x854,720x961,959x1280&from=bu&u=qI-ECSZtzZK9mVNMWMxagFCgSW0r1BGzY2QSB5JbiKQ&cs=959x0">
+    <div class="image-container">
+        <img class="photo" 
+             src="https://sun9-74.userapi.com/s/v1/ig2/N81w4ABZFsHjAB6-HNqyzzCwLdkNmmM0g_S23xnym9bZDpfNeN_5iiKRszvKph81WIQLtgZVqmKHKFHLvv6Q3bIW.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x214,240x320,360x480,480x641,540x721,640x854,720x961,959x1280&from=bu&u=qI-ECSZtzZK9mVNMWMxagFCgSW0r1BGzY2QSB5JbiKQ&cs=959x0" 
+             alt="Фотография">
+        <div class="black-rectangle">cenzura</div>
+    </div>
 </body>
 </html>
